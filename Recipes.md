@@ -29,4 +29,6 @@
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/pigman_agitator.png" width="250">
 
 ### Item Accumulator
+**There is no recipe for this item yet as it is not complete.**
+
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/item_accumulator.png" width="250">
