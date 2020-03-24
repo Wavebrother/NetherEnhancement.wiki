@@ -1,13 +1,13 @@
 ### Tier Conversions
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_to_empowered.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/empowered_to_extreme.png" width="250">
 
+<img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/extreme_to_empowered.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/empowered_to_quartz.png" width="250">
+
 ### Quartz Pedestal
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_pedestal.png" width="250">
 
 ### Quartz Fruit
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_fruit.png" width="250">
-
-<img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/extreme_to_empowered.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/empowered_to_quartz.png" width="250">
 
 ## All of the items below have corresponding recipes using their respective tier materials
 ### Quartz Stick
